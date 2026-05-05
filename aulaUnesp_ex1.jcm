@@ -1,0 +1,11 @@
+mas aulaUnesp_ex1 {
+
+    agent robo: src/agt/robo.asl {
+        focus: w.env 
+    }
+
+    workspace w {
+        artifact env: env.Ambiente 
+    }
+
+}

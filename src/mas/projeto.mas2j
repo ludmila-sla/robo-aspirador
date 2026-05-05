@@ -1,0 +1,7 @@
+mas projeto {
+
+    environment: env.Ambiente
+
+    agents:
+        robo
+}
